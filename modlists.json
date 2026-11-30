@@ -16,15 +16,15 @@
       
     },
     "download_metadata": {
-      "Hash": "B6tL130L4Ew=",
-      "Size": 2516529968,
+      "Hash": "wqHet46ZjgI=",
+      "Size": 2516836442,
       "NumberOfArchives": 1743,
-      "SizeOfArchives": 210983875195,
-      "NumberOfInstalledFiles": 861567,
-      "SizeOfInstalledFiles": 456336353113,
-      "TotalSize" : 667320228308
+      "SizeOfArchives": 198371316046,
+      "NumberOfInstalledFiles": 861730,
+      "SizeOfInstalledFiles": 419586908053,
+      "TotalSize" : 617958224099
     },
-    "version": "1.0.1"
+    "version": "1.0.2"
   }
 ]
 
