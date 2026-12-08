@@ -23,7 +23,12 @@
       "machineURL": "Garuda",
       "discordURL": "",
       "websiteURL": "",
-      "nexusCollection": null
+      "nexusCollection": {
+        "collectionId": "564232",
+        "slug": "h3aqx2",
+        "domainName": "skyrimspecialedition",
+        "lastRevisionNumber": 1
+      }
     },
     "download_metadata": {
       "Hash": "2tkGuc+mZxQ=",
