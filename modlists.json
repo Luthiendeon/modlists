@@ -19,7 +19,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Luthiendeon/modlists/main/garuda1.webp",
       "readme": "https://www.nexusmods.com/skyrimspecialedition/articles/12638",
-      "download": "https://authored-files.wabbajack.org/Garuda.wabbajack_47700d51-dbf6-4b1e-8951-5470451b5627",
+      "download": "https://authored-files.wabbajack.org/Garuda.wabbajack_032a3fa3-716f-43a4-a13b-0300ea9fc94c",
       "machineURL": "Garuda",
       "discordURL": "",
       "websiteURL": "",
@@ -31,17 +31,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "vTbjTkuAeFI=",
-      "Size": 2014893692,
-      "NumberOfArchives": 1849,
-      "SizeOfArchives": 204011604077,
-      "NumberOfInstalledFiles": 916504,
-      "SizeOfInstalledFiles": 413995825437,
-      "TotalSize": 618007429514
+      "Hash": "zCcf9Vtr9RA=",
+      "Size": 2062771737,
+      "NumberOfArchives": 1851,
+      "SizeOfArchives": 204115505775,
+      "NumberOfInstalledFiles": 915887,
+      "SizeOfInstalledFiles": 414431338514,
+      "TotalSize": 618546844289
     },
-    "version": "1.0.8.1",
+    "version": "1.0.9",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-22T17:07:21.0962327Z",
+    "dateUpdated": "2026-12-24T15:25:47.8879844Z",
     "repositoryName": ""
   }
 ]
